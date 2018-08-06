@@ -1,5 +1,3 @@
-# Task1. OKBQA Platform
-
 ## Goal
 * To report performance evaluation of OKBQA workflows
 ## ToDo
