@@ -1,9 +1,17 @@
 # Goal
 * To report performance evaluation of OKBQA workflows
+
 # ToDo
 * To make other modules ready for use.
 * To evaluate workflows using NLQ50.
 * To find reasonable evaluation data set.
+
+# Members
+* Jin-Dong Kim (Coordinator, Templator)
+* Sang-Min An (Evaluator)
+* Jiseong Kim (Controller)
+* Andre Freitas (Disambigurator)
+
 # 1st day progress
 ### More OKBQA modules
 * [TGM] LODQA Templator - done
