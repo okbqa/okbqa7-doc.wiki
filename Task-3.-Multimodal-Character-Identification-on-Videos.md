@@ -1,0 +1,1 @@
+Task 3. Multimodal Character Identification on Videos
