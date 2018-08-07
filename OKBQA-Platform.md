@@ -19,11 +19,13 @@
 ### Evaluation
 * Evaluator web service URL
 
-``` http://ws.okbqa.org:31999/evaluation ```
+```
+http://ws.okbqa.org:31999/evaluation
+```
 
   * test-configuration.json
 
-```
+```json
 {
   "language": "en",
   "data_url": "http://ws.okbqa.org/down/dbpedia_train_answers.json",
@@ -62,5 +64,7 @@
 
   * curl command
 
-``` curl -i -H "Content-Type:application/json" -d @test-configuration.json http://ws.okbqa.org:31999/evaluation ```
+```
+curl -i -H "Content-Type:application/json" -d @test-configuration.json http://ws.okbqa.org:31999/evaluation
+```
  
