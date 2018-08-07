@@ -9,5 +9,9 @@
 - Sangha Nam
 - Sooji Yoon
 - Minho Lee
+- Giyeon Shin
 - Sukhyun Nam
+
+### Benchmark dataset with description
+- https://github.com/machinereading/okbqa-7-task4/
 
