@@ -24,7 +24,7 @@
 
 ## 2nd day progress
 
-**Additional Text Feature extracted from Video**
+**Additional Textutal Feature extracted from Video**
 Description sentence를 어떻게 표현할까?
 1안) 직접 Frame(이미지)를 설명하는 sentence를 생성해서 추가 (Pre-trained 된 모델을 활용)
 * [Image Captioning challenge page](https://competitions.codalab.org/competitions/3221#results)
@@ -46,10 +46,13 @@ Description sentence를 어떻게 표현할까?
 		"emotional_behavior": "Ross, Rachel, Monica, Phoebe and Chandler are tired after the play.",
 ```
 
-**Video Feature**
+**Visual Feature**
+
 구현 시작 : Crop face images using MTCNN, and extract feature using ResNet model pretrained VGGFace2 Dataset 
 
 임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의
+
 분량은 어느정도가 필요할지? - Test Size : 40여개 scene  (2~3화)
+
 * Big bang Theory (Chen & Choi, 2016) -- 캐릭터 인식 데이터가 구축되어 있다 하는데 github에 없음. 확인 필요
 * 뽀로로 Data fron SNU BI Lab - 추가적으로 대본보고 캐릭터 태깅 필요
