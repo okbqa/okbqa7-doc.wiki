@@ -87,8 +87,20 @@ curl -i -H "Content-Type:application/json" -d @test-configuration.json http://ws
 
 ## False Positive Example
 
-* Question: 
+* Question: Give me all movies with Tom Cruise
+* SPARQL
 
+```SPARQL
+SELECT ?v3 WHERE {
+   ?v3 a <http://dbpedia.org/ontology/Film> .
+   ?v3 ?v10 <http://dbpedia.org/resource/Tom_Cruise>
+}
+```
+
+* TP : 28 (http://dbpedia.org/ontology/starring)
+* FN : 4
+* FP : 105 
+  * example: Van Helsing (http://dbpedia.org/ontology/wikiPageWikiLink)
 ## Issues
 
 * components are not yet engineered for the dataset
