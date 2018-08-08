@@ -22,7 +22,13 @@
 * 임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의
 
 ## 2nd day progress
+Description sentence를 어떻게 표현할까?
+1안) 직접 Frame(이미지)를 설명하는 sentence를 생성해서 추가
+* [Image Captioning challenge page](https://competitions.codalab.org/competitions/3221#results)
+* [Image Captioning Model](https://github.com/KranthiGV/Pretrained-Show-and-Tell-model)
 
-[Image Captioning challenge page](https://competitions.codalab.org/competitions/3221#results)
-[Image Captioning Model](https://github.com/KranthiGV/Pretrained-Show-and-Tell-model)
+위 Sentence를 자막 문장과 같은 방식으로 벡터로 표현(Glove+ELMo --> LSTM)으로 
+
+2안) Video feature vector와 문장 vector로 부터 latent 하게 생성
+* [Kim et al. "Deepstory: Video story qa by deep embedded memory networks." IJCAI. 2017](https://arxiv.org/ftp/arxiv/papers/1707/1707.00836.pdf)
 
