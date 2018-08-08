@@ -32,3 +32,4 @@ Description sentence를 어떻게 표현할까?
 2안) Video feature vector와 문장 vector로 부터 latent 하게 생성
 * [Kim et al. "Deepstory: Video story qa by deep embedded memory networks." IJCAI. 2017](https://arxiv.org/ftp/arxiv/papers/1707/1707.00836.pdf)
 
+구현 시작 : Crop face images using MTCNN, and extract feature using ResNet model pretrained VGGFace2 Dataset 
