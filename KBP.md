@@ -69,8 +69,8 @@ Steve Jobs is founder of Apple Inc.
 			"type": "P",
 			"score": 0.87,
 			"index":1,
-			"eType": "ENTITY",
-			"oType": ["Person", "CEO"]
+			"e_type": "ENTITY",
+			"o_type": ["Person", "CEO"]
 		},
 		{
 			"name": "Apple Inc.",
@@ -79,8 +79,8 @@ Steve Jobs is founder of Apple Inc.
 			"type": "O",
 			"score": 0.79,
 			"index":2,
-			"eType": "DISCOVERED",
-			"oType": ["Organization", "Company"]
+			"e_type": "DISCOVERED",
+			"o_type": ["Organization", "Company"]
 		}
 	]
 }
