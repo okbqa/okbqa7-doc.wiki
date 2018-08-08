@@ -31,18 +31,3 @@ Description sentence를 어떻게 표현할까?
 
 2안) Video feature vector와 문장 vector로 부터 latent 하게 생성 (training 시 3세부에서 태깅한 scene에 대한 설명을 활용)
 * [Kim et al. "Deepstory: Video story qa by deep embedded memory networks." IJCAI. 2017](https://arxiv.org/ftp/arxiv/papers/1707/1707.00836.pdf)
-```
-"start_time": "00:01:45;01", 
-		"end_time": "00:01:54;23", 
-		"place": "none", 
-		"spot": "none", 
-		"related_person": "none", 
-		"relate_between_obj": "Ross, Chandler, Phoebe, Monica, and Rachel are sitting on the chair.",
-		"emotional_behavior": "Ross, Rachel, Monica, Phoebe and Chandler are tired after the play.",
-```
-
-구현 시작 : Crop face images using MTCNN, and extract feature using ResNet model pretrained VGGFace2 Dataset 
-
-임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의
-* Big bang Theory (Chen & Choi)
-* 뽀로로
