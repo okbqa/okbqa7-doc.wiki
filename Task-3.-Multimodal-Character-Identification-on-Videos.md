@@ -17,8 +17,12 @@
  
 * Using Description Sentence Vector
 
-## TODO
+## 1st day TODO plan
 * 아이디어 구체화 및 가능한 부분 구현 
 * 임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의
 
+## 2nd day progress
+
+[Image Captioning challenge page](https://competitions.codalab.org/competitions/3221#results)
+[Image Captioning Model](https://github.com/KranthiGV/Pretrained-Show-and-Tell-model)
 
