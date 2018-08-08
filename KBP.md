@@ -85,6 +85,209 @@ Steve Jobs is founder of Apple Inc.
 
 ```
 
+<!--io format
+
+ÇöÀç ÇÏ°í ÀÖ´Â task definition-->
+
+ 
+
+## Pronoun Detection and Coreference Resolution Module
+
+### Introduction
+
+Pronoun Detection and Coreference Resolution Module aims to find all pronouns and groups same entities and pronouns that points real world objects. In this module, we distinguish all pronouns in given text and this module verifies that entities and pronouns refer to the same.
+
+## Pronoun Detection + Coreference Resolution Module
+
+## Pronoun Detection
+
+### Module I/O Format
+
+* Input
+
+- plain_text: Original text given as input
+
+- entity_tagged_text: Text with possible mentions marked as [mention]. A single space character follows after mention.
+
+- entities: List of entities. Entities are represented as dictionary.
+
+ 
+
+* Output
+
+- plain_text: Original text given as input
+
+- entity_pronoun_tagged_text : Test with possible mentions and pronouns marked as [mention or pronoun].
+
+- entities: List of entities.
+
+- pronouns: List of pronouns.
+
+ 
+entities properties
+
+- name: Mention or Pronoun name
+
+- start_index: Start index of entity in plain text
+
+- end_index: End index of entity in plain text
+
+- type: PLOMT Type, which means Person, Location, Organization, Misc, and Time respectively.
+
+- score: Confidence score of mention, ranges between 0~1
+
+- index: index of mention, sorted by start index. Start with 1.
+
+- e_type: "entity", "mention", "discovered"
+
+- o_type : Knowledge Ontology Type List
+
+pronouns properties
+
+- name: Pronoun name
+
+- start_index: Start index of entity in plain text
+
+- end_index: End index of entity in plain text
+
+- index: index of mention, sorted by start index. Start with 1.
+
+
+
+
+## Coreference Resolution Module
+
+* Input (same as pronoun detection module output)
+
+- Pronouns
+- Entities
+- plain_text
+- entity_pronoun_tagged_text
+
+* output
+- plain_text
+- entity_pronoun_tagged_text
+- pronoun-entity_exchanged_text: text converted to entity referenced by pronoun
+- pronouns : a list of pronouns
+- entities : a list of entities 
+
+entities properties:
+
+- name: Mention name
+
+- start_index: Start index of entity in plain text
+
+- end_index: End index of entity in plain text
+
+- type: PLOMT Type, which means Person, Location, Organization, Misc, and Time respectively.
+
+- index: index of mention, sorted by start index. Start with 1.
+
+- coref_group_number : Index grouped by coreference resolution
+
+- score: Confidence score of mention, ranges between 0~1
+
+- e_type: "entity", "mention", "discovered"
+
+- o_type : Knowledge Ontology Type List
+
+pronoun properties:
+
+- name: Pronoun name
+
+- start_index: Start index of entity in plain text
+
+- end_index: End index of entity in plain text
+
+- index: index of mention, sorted by start index. Start with 1.
+
+- coref_group_number : Index grouped by coreference resolution
+
+- score: Confidence score of pronouns ranges between 0~1
+
+
+
+Input example
+
+```
+
+{
+	"plain_text": "Steve Jobs is founder of Apple Inc. He is ...",
+	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple Inc.] ",
+	"entities": [
+		{
+			"name": "Steve Jobs",
+			"start_index": 0,
+			"end_index": 9,
+			"type": "P",
+			"score": 0.87,
+			"index": 1,
+			"e_type": "entity",
+			"o_type": ["Person", "CEO"]
+		},
+		{
+			"name": "Apple Inc.",
+			"start_index": 25,
+			"end_index": 34,
+			"type": "O",
+			"score": 0.79,
+			"index": 2,
+			"e_type": "discovered",
+			"o_type": ["Organization", "Company"]
+		},
+		...
+	]
+
+}
+
+
+```
+
+Output
+
+```
+{
+	"plain_text": "Steve Jobs is founder of Apple Inc. He is ...",
+	"entity_pronoun_tagged_text": "[Steve Jobs]  is founder of [Apple Inc.] [He] is ...",
+	"pronoun-entity_exchanged_text": "[Steve Jobs] is founder of [Apple Inc.] [Steve Jobs] is ..."
+	"entities": [
+		{
+			"name": "Steve Jobs",
+			"start_index": 0,
+			"end_index": 10,
+			"type": "P",
+			"score": 0.87,
+			"index": 1,
+			"e_type": "entity",
+			"o_type": ["Person", "CEO"]
+			"coref_group_number" : 0
+		},
+		{
+			"name": "Apple Inc.",
+			"start_index": 25,
+			"end_index": 35,
+			"type": "O",
+			"score": 0.79,
+			"index": 2,
+			"e_type": "discovered",
+			"o_type": ["Organization", "Company"],
+			"coref_group_number" : 1
+		}, ...
+	],
+	"pronouns": [
+		{
+			"name": "He",
+			"start_index": 36
+			"end_index": 38,
+			"index": 1
+			"coref_group_number": 0
+			"score": 0.93
+		}, ...
+	]
+			
+		
+}
+```
 
 
 ## Relation Extraction
