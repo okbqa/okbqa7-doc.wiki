@@ -25,7 +25,9 @@
 ## 2nd day progress
 
 **Additional Textutal Feature extracted from Video**
+
 Description sentence를 어떻게 표현할까?
+
 1안) 직접 Frame(이미지)를 설명하는 sentence를 생성해서 추가 (Pre-trained 된 모델을 활용)
 * [Image Captioning challenge page](https://competitions.codalab.org/competitions/3221#results)
 * [Image Captioning Model](https://github.com/KranthiGV/Pretrained-Show-and-Tell-model)
