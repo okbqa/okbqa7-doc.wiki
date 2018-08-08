@@ -23,6 +23,8 @@
 * 임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의
 
 ## 2nd day progress
+**방향성**
+Lee et al(2018) Coreference Resolution 모델에 Multimodal Feature를 결합한다.
 
 **Additional Textutal Feature extracted from Video**
 
