@@ -87,11 +87,9 @@ curl -i -H "Content-Type:application/json" -d @test-configuration.json http://ws
 
 * Question:  
 
-## Updates in Controller
-
-* New function: I/O format checking and alarming
-  * Now, Controller checks whether I/O formats of user-provided modules are consistent with the standard I/O specification of OKBQA.
-  * When Controller faces the inconsistency of I/O formats, it immediately stops the pipeline and reports about the inconsistency to users.
-  * This I/O format checking is done only if names of modules are one of "TGM", "DM", "QGM", or "AGM". Otherwise, you can use any freely designed I/O formats for your own pipeline specification.
+## Controller update: I/O format checking and alarming
+* Now, Controller checks whether I/O formats of user-provided modules are consistent with the standard I/O specification of OKBQA.
+* When Controller faces the inconsistency of I/O formats, it immediately stops the pipeline and reports about the inconsistency to users.
+* This I/O format checking is done only if names of modules are one of "TGM", "DM", "QGM", or "AGM". Otherwise, you can use any freely designed I/O formats for your own pipeline specification.
  
 
