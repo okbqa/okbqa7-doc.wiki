@@ -68,24 +68,43 @@ http://ws.okbqa.org:31999/evaluation
 curl -i -H "Content-Type:application/json" -d @test-configuration.json http://ws.okbqa.org:31999/evaluation
 ```
 
+# 2nd day progress
+
 ## Evaluation setup
 
 * The OKBQA default English workflow
-* Data: QALD3 for DBpedia3.8 (100 questions)
+* Data: QALD3 for DBpedia 3.8
+  * 100 questions in the training data set
+  * 7 questions are dropped due to empty answer
   * converted to JSON (93 questions)
 
 ## Initial Evaluation Results
 
-* correct_answer_rate: 0.06451612903225806, 
-* partial_answer_rate: 0.21505376344086022, 
-* false_negative_answer_rate: 0.4838709677419355, 
-* false_positive_answer_rate: 0.5376344086021505, 
-* failure_rate: 0.27956989247311825, 
-* time_out_rate: 0.10752688172043011
+* correct_answer_rate : 0.06451612903225806, 
+* partial_answer_rate : 0.20430107526881722, 
+* false_negative_answer_rate : 0.5268817204301075, 
+* false_positive_answer_rate : 0.5698924731182796, 
 
 ## False Positive Example
 
-* Question:  
+* Question: 
+
+## Issues
+
+* components are not yet engineered for the dataset
+
+## To Do
+* Error analysis and report to the community.
+* Evaluation of multiple workflows remains to be done.
+
+## Example of Improvement
+* One problem in the QGM is identified and fixed
+  * correct_answer_rate : 0.06451612903225806, 
+  * partial_answer_rate : 0.21505376344086022, 
+  * false_negative_answer_rate : 0.4838709677419355, 
+  * false_positive_answer_rate : 0.5376344086021505, 
+  * failure_rate : 0.27956989247311825, 
+  * time_out_rate : 0.10752688172043011
 
 ## Controller update: I/O format checking and alarming
 * Now, Controller checks whether I/O formats of user-provided modules are consistent with the standard I/O specification of OKBQA.
