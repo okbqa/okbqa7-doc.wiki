@@ -84,11 +84,6 @@ Steve Jobs is founder of Apple Inc.
 }
 
 ```
-
-<!--io format
-
-ÇöÀç ÇÏ°í ÀÖ´Â task definition-->
-
  
 
 ## Pronoun Detection and Coreference Resolution Module
@@ -103,23 +98,19 @@ Pronoun Detection and Coreference Resolution Module aims to find all pronouns an
 
 ### Module I/O Format
 
-* Input
-
+#### Input
 - plain_text: Original text given as input
 - entity_tagged_text: Text with possible mentions marked as [mention]. A single space character follows after mention.
 - entities: List of entities. Entities are represented as dictionary.
 
- 
 
-* Output
-
+#### Output
 - plain_text: Original text given as input
 - entity_pronoun_tagged_text : Test with possible mentions and pronouns marked as [mention or pronoun].
 - entities: List of entities.
 - pronouns: List of pronouns.
 
- 
-entities properties
+##### entities properties
 
 - name: Mention or Pronoun name
 - start_index: Start index of entity in plain text
@@ -130,7 +121,7 @@ entities properties
 - e_type: "entity", "mention", "discovered"
 - o_type : Knowledge Ontology Type List
 
-pronouns properties
+##### pronouns properties
 
 - name: Pronoun name
 - start_index: Start index of entity in plain text
@@ -142,22 +133,20 @@ pronouns properties
 
 ## Coreference Resolution Module
 
-* Input (same as pronoun detection module output)
-
+#### Input (same as pronoun detection module output)
 - Pronouns
 - Entities
 - plain_text
 - entity_pronoun_tagged_text
 
-* output
+#### output
 - plain_text
 - entity_pronoun_tagged_text
 - pronoun-entity_exchanged_text: text converted to entity referenced by pronoun
 - pronouns : a list of pronouns
 - entities : a list of entities 
 
-entities properties:
-
+##### entities properties:
 - name: Mention name
 - start_index: Start index of entity in plain text
 - end_index: End index of entity in plain text
@@ -169,8 +158,7 @@ entities properties:
 - e_type: "entity", "mention", "discovered"
 - o_type : Knowledge Ontology Type List
 
-pronoun properties:
-
+##### pronoun properties:
 - name: Pronoun name
 - start_index: Start index of entity in plain text
 - end_index: End index of entity in plain text
@@ -179,7 +167,7 @@ pronoun properties:
 - score: Confidence score of pronouns ranges between 0~1
 
 
-Input example
+#### Input example
 
 ```
 
@@ -215,7 +203,7 @@ Input example
 
 ```
 
-Output
+#### Output
 
 ```
 {
