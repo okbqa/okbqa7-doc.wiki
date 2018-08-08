@@ -106,9 +106,7 @@ Pronoun Detection and Coreference Resolution Module aims to find all pronouns an
 * Input
 
 - plain_text: Original text given as input
-
 - entity_tagged_text: Text with possible mentions marked as [mention]. A single space character follows after mention.
-
 - entities: List of entities. Entities are represented as dictionary.
 
  
@@ -116,40 +114,27 @@ Pronoun Detection and Coreference Resolution Module aims to find all pronouns an
 * Output
 
 - plain_text: Original text given as input
-
 - entity_pronoun_tagged_text : Test with possible mentions and pronouns marked as [mention or pronoun].
-
 - entities: List of entities.
-
 - pronouns: List of pronouns.
 
  
 entities properties
 
 - name: Mention or Pronoun name
-
 - start_index: Start index of entity in plain text
-
 - end_index: End index of entity in plain text
-
 - type: PLOMT Type, which means Person, Location, Organization, Misc, and Time respectively.
-
 - score: Confidence score of mention, ranges between 0~1
-
 - index: index of mention, sorted by start index. Start with 1.
-
 - e_type: "entity", "mention", "discovered"
-
 - o_type : Knowledge Ontology Type List
 
 pronouns properties
 
 - name: Pronoun name
-
 - start_index: Start index of entity in plain text
-
 - end_index: End index of entity in plain text
-
 - index: index of mention, sorted by start index. Start with 1.
 
 
@@ -174,37 +159,24 @@ pronouns properties
 entities properties:
 
 - name: Mention name
-
 - start_index: Start index of entity in plain text
-
 - end_index: End index of entity in plain text
-
 - type: PLOMT Type, which means Person, Location, Organization, Misc, and Time respectively.
-
 - index: index of mention, sorted by start index. Start with 1.
-
 - coref_group_number : Index grouped by coreference resolution
-
 - score: Confidence score of mention, ranges between 0~1
-
+- coref_score: Confidence score of coreference group, ranges between 0~1
 - e_type: "entity", "mention", "discovered"
-
 - o_type : Knowledge Ontology Type List
 
 pronoun properties:
 
 - name: Pronoun name
-
 - start_index: Start index of entity in plain text
-
 - end_index: End index of entity in plain text
-
 - index: index of mention, sorted by start index. Start with 1.
-
 - coref_group_number : Index grouped by coreference resolution
-
 - score: Confidence score of pronouns ranges between 0~1
-
 
 
 Input example
