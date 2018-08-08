@@ -131,9 +131,9 @@ Output_all
 ```
 
 
-# Open Information Extraction
+## Open Information Extraction
 
-## Goal
+### Goal
 - Integrate an existing Open IE system (Graphene) into the KBP workflow.
 
 ### Contact
