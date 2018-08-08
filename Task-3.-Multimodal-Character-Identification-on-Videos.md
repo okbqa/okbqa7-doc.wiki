@@ -23,13 +23,22 @@
 
 ## 2nd day progress
 Description sentence를 어떻게 표현할까?
-1안) 직접 Frame(이미지)를 설명하는 sentence를 생성해서 추가
+1안) 직접 Frame(이미지)를 설명하는 sentence를 생성해서 추가 (Pre-trained 된 모델을 활용)
 * [Image Captioning challenge page](https://competitions.codalab.org/competitions/3221#results)
 * [Image Captioning Model](https://github.com/KranthiGV/Pretrained-Show-and-Tell-model)
 
 위 Sentence를 자막 문장과 같은 방식으로 벡터로 표현(Glove+ELMo --> LSTM)으로 
 
-2안) Video feature vector와 문장 vector로 부터 latent 하게 생성
+2안) Video feature vector와 문장 vector로 부터 latent 하게 생성 (training 시 3세부에서 태깅한 scene에 대한 설명을 활용)
 * [Kim et al. "Deepstory: Video story qa by deep embedded memory networks." IJCAI. 2017](https://arxiv.org/ftp/arxiv/papers/1707/1707.00836.pdf)
+```
+"start_time": "00:01:45;01", 
+		"end_time": "00:01:54;23", 
+		"place": "none", 
+		"spot": "none", 
+		"related_person": "none", 
+		"relate_between_obj": "Ross, Chandler, Phoebe, Monica, and Rachel are sitting on the chair.",
+		"emotional_behavior": "Ross, Rachel, Monica, Phoebe and Chandler are tired after the play.",
+```
 
 구현 시작 : Crop face images using MTCNN, and extract feature using ResNet model pretrained VGGFace2 Dataset 
