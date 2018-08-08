@@ -2,18 +2,3 @@
 * Kijong Han
 * Seong-Ho Choi
 * Giyeon Shin
-
-## Working Repository
-[OKBQA-7-TASK3](https://github.com/machinereading/okbqa-7-task3)
-
-## 1st day progress
-* 서로 구현한 모듈 내용과 상황을 설명함. 
-
-* 비디오 Feature를 어떻게 결합할지에 대한 아이디어 논의를 진행함 
-
-* Current Video Feature Extracting Module : ResNet152 - 문제
-
-* Crop face images using MTCNN, and extract feature using ResNet model pretrained VGGFace2 Dataset 
- 
-* Using Description Sentence Vector
-
