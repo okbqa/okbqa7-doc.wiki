@@ -50,7 +50,7 @@ Description sentence를 어떻게 표현할까?
 
 구현 시작 : Crop face images using MTCNN, and extract feature using ResNet model pretrained VGGFace2 Dataset 
 
-임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의
+** 임의의 대본에 적용될 수 있다는 것을 보여줄 수 있도록 새로운 비디오 데이터 확보 및 구축 논의 **
 
 분량은 어느정도가 필요할지? - Test Size : 40여개 scene  (2~3화)
 
