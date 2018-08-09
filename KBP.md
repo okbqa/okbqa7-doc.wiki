@@ -91,7 +91,7 @@ Steve Jobs is founder of Apple Inc. He is born in San Francisco.
 ```
  
 
-## Pronoun Detection and Coreference Resolution Module
+## Coreference Resolution Module
 
 ### Introduction
 
@@ -170,32 +170,38 @@ Pronoun Detection and Coreference Resolution Module aims to find all pronouns an
 ```
 
 {
-	"plain_text": "Steve Jobs is founder of Apple Inc. He is ...",
-	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple Inc.] ",
+	"plain_text": "Steve Jobs is founder of Apple. He is born in San Francisco",
+	"entity_pronoun_tagged_text": "[Steve Jobs]  is founder of [Apple]. [He] is born in [San Francisco].",
+	"pronoun-entity_exchanged_text": "[Steve Jobs] is founder of [Apple]. [Steve Jobs] is born in [San Francisco]."
+	"pronouns": [
+		{
+			"name": "He",
+			"start_index": 36,
+			"end_index": 38,
+			"index": 1,
+			"score": 1.00,
+			"coref_group_number": 0,
+			"coref_score": 0.96
+		}
+	]
 	"entities": [
 		{
 			"name": "Steve Jobs",
 			"start_index": 0,
-			"end_index": 9,
+			"end_index": 10,
 			"type": "P",
 			"score": 0.87,
 			"index": 1,
 			"e_type": "entity",
-			"o_type": ["Person", "CEO"]
+			"o_type": ["Person", "CEO"],
+			"coref_group_number" : 0,
+			"coref_score": -1
 		},
 		{
-			"name": "Apple Inc.",
+		    "name": "Apple",
 			"start_index": 25,
-			"end_index": 34,
-			"type": "O",
-			"score": 0.79,
-			"index": 2,
-			"e_type": "discovered",
-			"o_type": ["Organization", "Company"]
-		},
-		...
-	]
-
+			"end_index": 30,
+			...
 }
 
 
