@@ -36,6 +36,7 @@ ELD Module takes plain text as input and returns a json, which contains followin
 #### Entity/Mention properties
 Entity and mention shares same properties.
  - name: Entity text
+ - entity: Entity text in KB entity form
  - start_index: Start index of entity in plain text
  - end_index: End index of entity in plain text
  - type: One of `["P", "L", "O", "M", "T"]`, which means Person, Location, Organization, Misc, and Time respectively.
