@@ -48,16 +48,17 @@ Entity and mention shares same properties.
  - o_type: KB Ontology type list
 #### Input example
 ```
-Steve Jobs is founder of Apple Inc. He is born in San Francisco.
+Jobs is founder of Apple Inc. He is born in San Francisco.
 ```
 #### Output example
 ```
 {
-	"plain_text": "Steve Jobs is founder of Apple. He is born in San Francisco",
-	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple] . He is born in [San Francisco] .",
+	"plain_text": "Jobs is founder of Apple. He is born in San Francisco",
+	"entity_tagged_text": "[Jobs]  is founder of [Apple] . He is born in [San Francisco] .",
 	"entities": [
 		{
-			"name": "Steve Jobs",
+			"name": "Jobs",
+			"entity": "Steve_Jobs"
 			"start_index": 0,
 			"end_index": 10,
 			"type": "P",
@@ -67,7 +68,8 @@ Steve Jobs is founder of Apple Inc. He is born in San Francisco.
 			"o_type": ["Person", "CEO"]
 		},
 		{
-			"name": "Apple",
+			"name": "Apple",,
+			"entity": "Apple_Inc.",
 			"start_index": 25,
 			"end_index": 30,
 			"type": "O",
@@ -78,6 +80,7 @@ Steve Jobs is founder of Apple Inc. He is born in San Francisco.
 		},
 		{
 			"name": "San Francisco",
+			"entity": "San_Francisco",
 			"start_index": 46,
 			"end_index": 59,
 			"type": "L",
