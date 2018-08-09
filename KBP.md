@@ -35,13 +35,13 @@ ELD Module takes plain text as input and returns a json, which contains followin
 
 #### Entity/Mention properties
 Entity and mention shares same properties.
- - name: Entity text
+ - name: Entity text in surface form
  - entity: Entity text in KB entity form
  - start_index: Start index of entity in plain text
  - end_index: End index of entity in plain text
  - type: One of `["P", "L", "O", "M", "T"]`, which means Person, Location, Organization, Misc, and Time respectively.
  - score: Confidence score of entity, ranges between 0~1
- - index: Index of entity, sorted by start index. Start with 1.
+ - id: Index of entity, sorted by start index. Start with 1.
  - e_type: One of `["entity", "discovered", "mention"]`. 
  -- "entity" is tagged when EL module successfully linked this mention. 
  -- "discovered" is tagged when ED module predicted this mention as possible entity.
@@ -64,7 +64,7 @@ Jobs is founder of Apple Inc. He is born in San Francisco.
 			"end_index": 10,
 			"type": "P",
 			"score": 0.87,
-			"index": 1,
+			"id": 1,
 			"e_type": "entity",
 			"o_type": ["Person", "CEO"]
 		},
@@ -75,7 +75,7 @@ Jobs is founder of Apple Inc. He is born in San Francisco.
 			"end_index": 30,
 			"type": "O",
 			"score": 0.79,
-			"index": 2,
+			"id": 2,
 			"e_type": "discovered",
 			"o_type": ["Organization", "Company"]
 		},
@@ -86,7 +86,7 @@ Jobs is founder of Apple Inc. He is born in San Francisco.
 			"end_index": 59,
 			"type": "L",
 			"score": 0.95,
-			"index": 3,
+			"id": 3,
 			"e_type": "entity",
 			"o_type": ["City", "Location"]
 		}
