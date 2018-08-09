@@ -57,8 +57,8 @@ Steve Jobs is founder of Apple Inc.
 #### Output example
 ```
 {
-	"plain_text": "Steve Jobs is founder of Apple.",
-	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple] .",
+	"plain_text": "Steve Jobs is founder of Apple. He is born in San Francisco.",
+	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple] . He is born in [San Francisco] .",
 	"entities": [
 		{
 			"name": "Steve Jobs",
@@ -80,6 +80,7 @@ Steve Jobs is founder of Apple Inc.
 			"e_type": "discovered",
 			"o_type": ["Organization", "Company"]
 		}
+
 	]
 }
 
