@@ -18,10 +18,6 @@
 ### Minutes (18.08.07-08)
 [Google doc](https://docs.google.com/document/d/1aVZXa2KmplcXsMRgYABjW2i9Cw9HcXtYRXcoY3jjgg4/edit)
 
-
-<!--io format
-현재 하고 있는 task definition-->
-
 ## Entity Linking & Discovery Module
 ### Introduction
 The goal of Entity Linking & Discovery Module(ELD Module) is to find real world entities in text. In this section, we distinguish "entity" and "mention". Entity is a word sequence that represents real word object, and mention is a word sequence that can be entities.
@@ -52,12 +48,12 @@ Entity and mention shares same properties.
  - o_type: KB Ontology type list
 #### Input example
 ```
-Steve Jobs is founder of Apple Inc.
+Steve Jobs is founder of Apple Inc. He is born in San Francisco.
 ```
 #### Output example
 ```
 {
-	"plain_text": "Steve Jobs is founder of Apple. He is born in San Francisco.",
+	"plain_text": "Steve Jobs is founder of Apple. He is born in San Francisco",
 	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple] . He is born in [San Francisco] .",
 	"entities": [
 		{
@@ -79,11 +75,19 @@ Steve Jobs is founder of Apple Inc.
 			"index": 2,
 			"e_type": "discovered",
 			"o_type": ["Organization", "Company"]
+		},
+		{
+			"name": "San Francisco",
+			"start_index": 46,
+			"end_index": 59,
+			"type": "L",
+			"score": 0.95,
+			"index": 3,
+			"e_type": "entity",
+			"o_type": ["City", "Location"]
 		}
-
 	]
 }
-
 ```
  
 
