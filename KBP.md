@@ -57,8 +57,8 @@ Steve Jobs is founder of Apple Inc.
 #### Output example
 ```
 {
-	"plain_text": "Steve Jobs is founder of Apple Inc.",
-	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple Inc.] ",
+	"plain_text": "Steve Jobs is founder of Apple.",
+	"entity_tagged_text": "[Steve Jobs]  is founder of [Apple] .",
 	"entities": [
 		{
 			"name": "Steve Jobs",
@@ -71,9 +71,9 @@ Steve Jobs is founder of Apple Inc.
 			"o_type": ["Person", "CEO"]
 		},
 		{
-			"name": "Apple Inc.",
+			"name": "Apple",
 			"start_index": 25,
-			"end_index": 35,
+			"end_index": 30,
 			"type": "O",
 			"score": 0.79,
 			"index": 2,
