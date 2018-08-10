@@ -5,6 +5,7 @@
 - Sharing datasets for Korean KBP tasks
 
 ### Member
+- Andre Freitas
 - Eun-kyung Kim
 - Sangha Nam
 - Sooji Yoon
